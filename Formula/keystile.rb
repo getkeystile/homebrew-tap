@@ -3,27 +3,27 @@
 class Keystile < Formula
   desc "Credential-brokering proxy for AI agents"
   homepage "https://github.com/getkeystile/keystile"
-  version "0.2.4"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/getkeystile/keystile/releases/download/v0.2.4/keystile_0.2.4_darwin_arm64.tar.gz"
-      sha256 "ec6f8c9028ff90861cb5295b63e029bf00634575f432eb369ebd2f9b3f82600b"
+      url "https://github.com/getkeystile/keystile/releases/download/v0.3.0/keystile_0.3.0_darwin_arm64.tar.gz"
+      sha256 "c1517b4927bee5a05f937fc4b8146e4b3258e1f244c00b9e07b5bcb538746eca"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/getkeystile/keystile/releases/download/v0.2.4/keystile_0.2.4_linux_amd64.tar.gz"
-      sha256 "27ccbb06c1f98c6e7d97511d895547e4ba309a5c45c79de9cd6b3a7686e8553c"
+      url "https://github.com/getkeystile/keystile/releases/download/v0.3.0/keystile_0.3.0_linux_amd64.tar.gz"
+      sha256 "135cddaed8566195e8f2eb12180bb188c97f2e307c229849fe9769b162a5e9b2"
     end
 
     on_arm do
-      url "https://github.com/getkeystile/keystile/releases/download/v0.2.4/keystile_0.2.4_linux_arm64.tar.gz"
-      sha256 "8adcc0c2312c310785dc6a6cade0af76bbc4147c7001dcec92e162e64e124111"
+      url "https://github.com/getkeystile/keystile/releases/download/v0.3.0/keystile_0.3.0_linux_arm64.tar.gz"
+      sha256 "6f83426d713e794365ca58328642646b31676f1f9335548c630107110fdff02a"
     end
   end
 
